@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,keya@yopmail.com,Login12*,success
+Invalid login,invalid@yopmail.com,Invalid12*,failure

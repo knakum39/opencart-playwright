@@ -1,0 +1,14 @@
+[
+  {
+    "testName": "Valid login",
+    "email": "keya@yopmail.com",
+    "password": "Login12*",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid login",
+    "email": "invalid@yopmail.com",
+    "password": "Invalid12*",
+    "expected": "failure"
+  }
+]
